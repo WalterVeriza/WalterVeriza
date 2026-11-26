@@ -7,7 +7,7 @@ Antananarivo, Madagascar · À distance (UTC+3)
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-walter--veriza.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://walter-veriza.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.walterveriza.workers.dev-000000?style=for-the-badge&logo=cloudflare&logoColor=white)](https://portfolio.walterveriza.workers.dev)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-verizawalter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/verizawalter/)
 &nbsp;
@@ -45,4 +45,4 @@ Ouvert à des postes de Product Manager, Product Owner et AI Product Builder, en
 
 ## Portfolio
 
-[walter-veriza.vercel.app](https://walter-veriza.vercel.app) : études de cas, approche AI Product Builder, parcours et contact.
+[portfolio.walterveriza.workers.dev](https://portfolio.walterveriza.workers.dev) : études de cas, approche AI Product Builder, parcours et contact.
